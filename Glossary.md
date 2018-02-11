@@ -1,2 +1,2 @@
 # O
-[[Overfitting>./Overfitting]]
+[[Glossary/Overfitting]]
