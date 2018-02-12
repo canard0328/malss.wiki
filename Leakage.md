@@ -1,7 +1,7 @@
 Leakage (data leakage) represents the situation where information from outside the training dataset is used to create the model. This causes to overestimate the performance of the model.
 
 ## Examples
-We will use a dataset about users of a web service, and build a model predicting which user sign up a paid plan.
+We will use a dataset about users of a web service, and build a model predicting which user sign up for a paid plan.
 
 ## Types of leakage
 * Leaking test data into the training data.
