@@ -2,16 +2,8 @@ Leakage (data leakage) represents the situation where information from outside t
 
 ## Examples
 We will use a dataset about users of a web service, and build a model predicting which user sign up for a paid plan.
-
-## Types of leakage
-* Leaking test data into the training data.
-* Leaking the correct prediction or ground truth into the test data.
-* Leaking of information from the future into the past.
-* Retaining proxies for removed variables a model is restricted from knowing.
-* Reversing of intentional obfuscation, randomization or anonymization.
-* Inclusion of data not present in the model's operational environment.
-* Distorting information from samples outside of scope of the model's intended use.
-* Any of the above present in third party data joined to the training set.
+If the dataset has the variable which represents whether users registered their credit card information, the model might achieve unrealistically good predictions because almost only paid plan users registered their credit card information.
+However the model is useless for making predictions on new users because new users don't register their credit card information yet. 
 
 ## References
 1. [kaggle wiki: Leakage](https://www.kaggle.com/wiki/Leakage)
