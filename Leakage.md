@@ -1,4 +1,4 @@
-Leakage (data leakage) represents the situation where information from outside the training dataset is used to create the model.
+Leakage (data leakage) represents the situation where information from outside the training dataset is used to create the model. This causes to overestimate the performance of the model.
 
 # Types of leakage
 * Leaking test data into the training data.
